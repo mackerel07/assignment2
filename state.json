@@ -1,0 +1,65 @@
+{
+    "quizzes": [
+        {
+            "question": "파이썬 만든 사람은?",
+            "choices": [
+                "Guido",
+                "Linus",
+                "James",
+                "Mark"
+            ],
+            "answer": 1
+        },
+        {
+            "question": "리눅스 만든 사람은?",
+            "choices": [
+                "Guido",
+                "Linus",
+                "James",
+                "Mark"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "파이썬에서 리스트의 길이를 구하는 함수는?",
+            "choices": [
+                "size()",
+                "length()",
+                "len()",
+                "count()"
+            ],
+            "answer": 3
+        },
+        {
+            "question": "파이썬의 파일 확장자는?",
+            "choices": [
+                ".java",
+                ".py",
+                ".cpp",
+                ".txt"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "반복문에서 사용되는 키워드는?",
+            "choices": [
+                "if",
+                "for",
+                "def",
+                "class"
+            ],
+            "answer": 2
+        },
+        {
+            "question": "asdf",
+            "choices": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ],
+            "answer": 2
+        }
+    ],
+    "best_score": 5
+}
